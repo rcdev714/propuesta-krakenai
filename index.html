@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kraken AI — Informe Ejecutivo de Ingeniería</title>
+    <meta
+      name="description"
+      content="Propuesta técnica y estratégica para el desarrollo de Kraken AI. Análisis de ROI, costos y timeline."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- HERO / NAV -->
+    <nav class="topbar">
+      <div class="topbar-inner">
+        <span class="logo">🐙 <span class="logo-text">KRAKEN AI</span></span>
+        <span class="nav-tag">INFORME EJECUTIVO DE INGENIERÍA — FEB 2026</span>
+      </div>
+    </nav>
+
+    <!-- SIDE INDEX NAVIGATION -->
+    <nav class="side-nav">
+      <div class="side-nav-inner">
+        <a href="#hero" class="side-link active" data-section="hero">
+          <span class="dot"></span>
+          <span class="label">INICIO</span>
+        </a>
+        <a href="#problema" class="side-link" data-section="problema">
+          <span class="dot"></span>
+          <span class="label">DIAGNÓSTICO</span>
+        </a>
+        <a href="#mentalidad" class="side-link" data-section="mentalidad">
+          <span class="dot"></span>
+          <span class="label">ESTRATEGIA</span>
+        </a>
+        <a href="#flujo" class="side-link" data-section="flujo">
+          <span class="dot"></span>
+          <span class="label">MAPA RUTA</span>
+        </a>
+        <a href="#roi" class="side-link" data-section="roi">
+          <span class="dot"></span>
+          <span class="label">RETORNO ROI</span>
+        </a>
+        <a href="#proyecciones" class="side-link" data-section="proyecciones">
+          <span class="dot"></span>
+          <span class="label">ECONOMICS</span>
+        </a>
+        <a href="#costos" class="side-link" data-section="costos">
+          <span class="dot"></span>
+          <span class="label">PRESUPUESTO</span>
+        </a>
+        <a href="#ciclo" class="side-link" data-section="ciclo">
+          <span class="dot"></span>
+          <span class="label">MÉTODO</span>
+        </a>
+        <a href="#timeline" class="side-link" data-section="timeline">
+          <span class="dot"></span>
+          <span class="label">EJECUCIÓN</span>
+        </a>
+        <a href="#riesgos" class="side-link" data-section="riesgos">
+          <span class="dot"></span>
+          <span class="label">RIESGOS</span>
+        </a>
+        <a href="#requisitos" class="side-link" data-section="requisitos">
+          <span class="dot"></span>
+          <span class="label">PETICIONES</span>
+        </a>
+      </div>
+    </nav>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero" id="hero">
+        <div class="hero-content">
+          <p class="hero-label">DIRECTIVA TÉCNICA Y ESTRATÉGICA</p>
+          <h1 class="hero-title">Kraken AI</h1>
+          <p class="hero-subtitle">Motor de Automatización Lead-to-Cash</p>
+          <p class="hero-desc">
+            Análisis de viabilidad, matriz de costos, proyecciones de ROI y plan de
+            ejecución para el despliegue de un SaaS orientado al <strong>cierre de ventas reales</strong> vía WhatsApp + IA + Stripe.
+          </p>
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-number" data-count="10">0</span>
+              <span class="stat-unit">semanas</span>
+              <span class="stat-label">Tiempo estimado al primer cliente</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-prefix">$</span><span
+                class="stat-number"
+                data-count="95"
+              >0</span>
+              <span class="stat-unit">USD/mes</span>
+              <span class="stat-label">Costo de Infraestructura MVP</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-unit">sprints</span>
+              <span class="stat-label">Ciclo de desarrollo a producción</span>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <span>DESPLAZAR PARA VER EL INFORME COMPLETO</span>
+          <div class="scroll-arrow">↓</div>
+        </div>
+      </section>
+
+      <!-- SECTION: EL PROBLEMA -->
+      <section class="section" id="problema">
+        <div class="section-inner">
+          <span class="section-tag">01 — DIAGNÓSTICO DE SITUACIÓN</span>
+          <h2>Visión Inicial vs. Realidad Tecnica</h2>
+          <p class="section-desc">
+            El PRD V3 describe un producto ambicioso. Tras analizar los parámetros, 
+            la matriz de riesgos y la arquitectura propuesta, este es el diagnóstico profesional
+            para asegurar el éxito del proyecto.
+          </p>
+
+          <div class="comparison-grid">
+            <div class="comparison-card glass-card">
+              <div class="comparison-header bad">REQUERIMIENTOS DEL PRD</div>
+              <ul>
+                <li><span class="tag-epic">7 ÉPICAS</span> simultáneas</li>
+                <li><span class="tag-epic">24 USER STORIES</span></li>
+                <li><span class="tag-epic">10 SPRINTS</span> (20 semanas de desarrollo)</li>
+                <li>Voz IA + Drag&Drop + Automatización Ads + Generación Contenido</li>
+                <li>Asignado a <strong>1 solo desarrollador</strong></li>
+              </ul>
+              <div class="comparison-verdict bad">
+                RIESGO ESTRATÉGICO ALTO — PROBABILIDAD DE ÉXITO: ~5%
+              </div>
+            </div>
+            <div class="comparison-card glass-card">
+              <div class="comparison-header good">ENFOQUE DE VALOR (MVP)</div>
+              <ul>
+                <li>
+                  <span class="tag-mvp">1 FLUJO CORE</span> generador de ingresos
+                </li>
+                <li><span class="tag-mvp">4 COMPONENTES</span> esenciales de negocio</li>
+                <li><span class="tag-mvp">5 SPRINTS</span> (10 semanas de ciclo)</li>
+                <li>WhatsApp + IA + Sistema de Pagos (Stripe) + Dashboard</li>
+                <li>Foco exclusivo en <strong>automatización de ventas</strong></li>
+              </ul>
+              <div class="comparison-verdict good">
+                RIESGO CONTROLADO — PROBABILIDAD DE ÉXITO: ~90%
+              </div>
+            </div>
+          </div>
+
+          <div class="insight-callout glass-card">
+            <div class="insight-icon">■</div>
+            <div>
+              <strong>ANÁLISIS DE RECURSOS:</strong> El enfoque del PRD requeriría 12-18 meses
+              con un equipo técnico de 4-6 ingenieros senior. La viabilidad depende de
+              la <strong>secuencia de implementación</strong> para priorizar el flujo que genera retorno inmediato.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: MENTALIDAD -->
+      <section class="section section-dark" id="mentalidad">
+        <div class="section-inner">
+          <span class="section-tag">02 — ALINEACIÓN ESTRATÉGICA</span>
+          <h2>Eficiencia en el Retorno de Inversión</h2>
+          <p class="section-desc">
+            Comparativa entre el desarrollo basado en módulos aislados frente a un modelo
+            cohesionado enfocado en la validación temprana de mercado:
+          </p>
+
+          <div class="mindset-table">
+            <div class="mindset-row header-row">
+              <div>Enfoque Tradicional Modular</div>
+              <div>Enfoque de Eficiencia y Valor de Negocio</div>
+            </div>
+            <div class="mindset-row">
+              <div>"Son 7 módulos, cada uno toma ~2 semanas de trabajo"</div>
+              <div>
+                Identificar y resolver las <strong>dependencias críticas</strong> primero,
+                evitando meses de retrabajo futuro.
+              </div>
+            </div>
+            <div class="mindset-row">
+              <div>"El sistema de Drag & Drop es visualmente clave"</div>
+              <div>
+                Postergar componentes de alta complejidad (~26 pts) 
+                <strong>preserva presupuesto inicial</strong> para priorizar el cierre de ventas.
+              </div>
+            </div>
+            <div class="mindset-row">
+              <div>"La IA ya existe, solo es cuestión de conectarla"</div>
+              <div>
+                Invertir el 80% del tiempo en la <strong>robustez operativa</strong>, evitando la 
+                pérdida de clientes por resultados inconsistentes en producción.
+              </div>
+            </div>
+            <div class="mindset-row">
+              <div>"Fase 1: Configuración de Servidores + WhatsApp"</div>
+              <div>
+                Asegurar cimientos sólidos que permitan el <strong>escalamiento a 100 clientes</strong> 
+                sin degradación del servicio ni del sistema.
+              </div>
+            </div>
+          </div>
+
+          <div class="principle-box">
+            <p class="principle-text">
+              Priorizando el desarrollo "Revenue-First", 
+              <strong>se evita el gasto innecesario en sectores secundarios</strong>, acelerando el retorno de la inversión.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: FLUJO DE VALOR (Mermaid) -->
+      <section class="section" id="flujo">
+        <div class="section-inner">
+          <span class="section-tag">03 — MAPA DE RUTA (FLUJO DE VALOR)</span>
+          <h2>Estrategia de Desarrollo: Cimientos a Ingresos</h2>
+          <p class="section-desc">
+            Cada fase de despliegue sostiene a la siguiente. Solo se avanza al siguiente sprint cuando el actual está validado con pruebas reales.
+          </p>
+
+          <div class="mermaid-container glass-card">
+            <pre
+              class="mermaid"
+            >
+flowchart TD
+    A["Sprint 1: Infraestructura<br/>DB Multi-tenant + Auth"]
+    B["Sprint 2: Canal de Ventas<br/>WhatsApp API + IA"]
+    C["Sprint 3: Monetización<br/>Stripe Payments"]
+    D["Sprint 4: Panel de Control<br/>Dashboard Admin"]
+    E{"¿Validación de<br/>Generación de Valor?"}
+    F["Sprint N+1<br/>Siguiente Funcionalidad"]
+    G["Ajuste de Optimización<br/>Iteración Core"]
+
+    A --> B --> C --> D --> E
+    E -- Sí --> F
+    E -- No --> G
+    G --> A
+
+    style A fill:#050505,stroke:#0ea5e9,stroke-width:2px,color:#fff
+    style B fill:#050505,stroke:#8b5cf6,stroke-width:2px,color:#fff
+    style C fill:#050505,stroke:#10b981,stroke-width:2px,color:#fff
+    style D fill:#050505,stroke:#f97316,stroke-width:2px,color:#fff
+    style E fill:#050505,stroke:#eab308,stroke-width:2px,color:#fff
+    style F fill:#050505,stroke:#10b981,stroke-width:2px,color:#fff
+    style G fill:#050505,stroke:#ef4444,stroke-width:2px,color:#fff
+          </pre>
+          </div>
+
+          <p class="flow-rule">
+            <strong>REGLA DE ORO:</strong> No se inicia la construcción del Sprint N+1 hasta que el Sprint N esté funcionando y validado en producción.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION: ROI POR FEATURE -->
+      <section class="section section-dark" id="roi">
+        <div class="section-inner">
+          <span class="section-tag">04 — ANÁLISIS DE ROI POR FUNCIONALIDAD</span>
+          <h2>Impacto y Retorno de Capacidad Operativa</h2>
+          <p class="section-desc">
+            Evaluación técnica de cada característica solicitada según su relación esfuerzo-beneficio económico.
+          </p>
+
+          <!-- PRIORIDAD 1 -->
+          <h3 class="priority-header p1">
+            PRIORIDAD 1 — Funcionalidades Core (MVP)
+          </h3>
+          <div class="roi-table-wrapper">
+            <table class="roi-table">
+              <thead>
+                <tr>
+                  <th>Funcionalidad</th>
+                  <th>Esfuerzo (Pts)</th>
+                  <th>Tiempo Real</th>
+                  <th>Impacto Negocio</th>
+                  <th>ROI Proyectado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Core Multi-tenant</strong></td>
+                  <td>—</td>
+                  <td>2 sem.</td>
+                  <td> Estructura base obligatoria</td>
+                  <td>
+                    <div class="roi-bar" style="--width: 100%">CRÍTICO</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>WhatsApp IA Sales Engine</strong></td>
+                  <td>13 pts</td>
+                  <td>2-3 sem.</td>
+                  <td> Canal principal de ventas</td>
+                  <td>
+                    <div class="roi-bar" style="--width: 95%"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Pagos Integrados (Stripe)</strong></td>
+                  <td>10 pts</td>
+                  <td>1-2 sem.</td>
+                  <td> Automatización de facturación</td>
+                  <td>
+                    <div class="roi-bar" style="--width: 95%"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Dashboard de Administración</strong></td>
+                  <td>—</td>
+                  <td>1-2 sem.</td>
+                  <td> Visibilidad y gestión de leads</td>
+                  <td>
+                    <div class="roi-bar" style="--width: 80%"></div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">
+            → <strong>MVP Estimado: 6-8 semanas</strong> hasta el primer cliente pagando
+          </p>
+
+          <!-- PRIORIDAD 2 -->
+          <h3 class="priority-header p2">
+            PRIORIDAD 2 — Retención y Optimización
+          </h3>
+          <div class="roi-table-wrapper">
+            <table class="roi-table">
+              <thead>
+                <tr>
+                  <th>Funcionalidad</th>
+                  <th>Esfuerzo (Pts)</th>
+                  <th>Tiempo Real</th>
+                  <th>Impacto Negocio</th>
+                  <th>ROI Proyectado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Follow-ups Automáticos</strong></td>
+                  <td>13 pts</td>
+                  <td>2 sem.</td>
+                  <td> Reduce la deserción en un ~30%</td>
+                  <td>
+                    <div class="roi-bar p2-bar" style="--width: 70%">
+                      
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>CRM Secundario (Lead Scoring)</strong></td>
+                  <td>—</td>
+                  <td>2 sem.</td>
+                  <td> Mejora la eficiencia de conversión</td>
+                  <td>
+                    <div class="roi-bar p2-bar" style="--width: 60%">
+                      
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Motor de Reglas y Lógica</strong></td>
+                  <td>—</td>
+                  <td>2-3 sem.</td>
+                  <td> Personalización por tipo de cliente</td>
+                  <td>
+                    <div class="roi-bar p2-bar" style="--width: 50%">
+                      
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">
+            → Se inicia tras consolidar el flujo core de ventas
+          </p>
+
+          <!-- PRIORIDAD 3 -->
+          <h3 class="priority-header p3">
+            PRIORIDAD 3 — Funcionalidades de Escalamiento Futuro
+          </h3>
+          <div class="roi-table-wrapper">
+            <table class="roi-table">
+              <thead>
+                <tr>
+                  <th>Funcionalidad</th>
+                  <th>Esfuerzo (Pts)</th>
+                  <th>Tiempo Real</th>
+                  <th>Impacto Negocio</th>
+                  <th>ROI Proyectado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Agente de Voz IA</strong></td>
+                  <td>16 pts</td>
+                  <td>6-8 sem.</td>
+                  <td>Efecto "wow" secundario, alto costo operativo</td>
+                  <td>
+                    <div class="roi-bar p3-bar" style="--width: 20%"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Constructor Drag & Drop</strong></td>
+                  <td>26 pts</td>
+                  <td>8-12 sem.</td>
+                  <td>Complejidad alta, no es crítico al inicio</td>
+                  <td>
+                    <div class="roi-bar p3-bar" style="--width: 15%"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Automatización de Ads</strong></td>
+                  <td>16 pts</td>
+                  <td>4-6 sem.</td>
+                  <td> Alto riesgo operativo y de políticas</td>
+                  <td>
+                    <div class="roi-bar p3-bar" style="--width: 10%"></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Generación de Contenido Extendida</strong></td>
+                  <td>21 pts</td>
+                  <td>6-8 sem.</td>
+                  <td>Fuera del flujo core de ingresos</td>
+                  <td>
+                    <div class="roi-bar p3-bar" style="--width: 10%"></div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="warning-callout">
+            <strong> ANÁLISIS DE RIESGO POR PARALELISMO:</strong><br>
+            Intentar construir las 3 prioridades simultáneamente garantiza:<br>
+            0 Funcionalidades terminadas al mes 6 · 0 Ingresos · Agotamiento de presupuesto.<br>
+            <em>Esta es la realidad técnica que siguen empresas líderes como Stripe y Meta.</em>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: PROYECCIONES FINANCIERAS -->
+      <section class="section section-dark" id="proyecciones">
+        <div class="section-inner">
+          <span class="section-tag">05 — ECONOMICS PROYECTADOS</span>
+          <h2>Apalancamiento de Infraestructura</h2>
+          <p class="section-desc">
+            Visualización del crecimiento escalable entre costos técnicos de infraestructura e ingresos brutos generados.
+          </p>
+
+          <div class="chart-container glass-card">
+            <div class="chart-legend">
+              <span class="legend-item"><span class="legend-color cost"></span> Costos de Operación</span>
+              <span class="legend-item"><span class="legend-color rev"></span> Potencial de Ingresos</span>
+            </div>
+            
+            <div class="bar-chart">
+              <!-- Mes 1 -->
+              <div class="bar-group">
+                <div class="bar-wrapper">
+                  <div class="bar cost-bar" style="height: 15%;"></div>
+                  <div class="bar rev-bar" style="height: 5%;"></div>
+                </div>
+                <span class="bar-label">Mes 1<br><small>Arranque</small></span>
+              </div>
+              
+              <!-- Mes 2 -->
+              <div class="bar-group">
+                <div class="bar-wrapper">
+                  <div class="bar cost-bar" style="height: 15%;"></div>
+                  <div class="bar rev-bar" style="height: 12%;"></div>
+                </div>
+                <span class="bar-label">Mes 2<br><small>Lanzamiento Beta</small></span>
+              </div>
+
+              <!-- Mes 3 -->
+              <div class="bar-group">
+                <div class="bar-wrapper">
+                  <div class="bar cost-bar" style="height: 25%;"></div>
+                  <div class="bar rev-bar" style="height: 35%;"></div>
+                </div>
+                <span class="bar-label">Mes 3<br><small>Punto de Equilibrio</small></span>
+              </div>
+
+              <!-- Mes 6 -->
+              <div class="bar-group">
+                <div class="bar-wrapper">
+                  <div class="bar cost-bar" style="height: 35%;"></div>
+                  <div class="bar rev-bar" style="height: 70%;"></div>
+                </div>
+                <span class="bar-label">Mes 6<br><small>Escalamiento</small></span>
+              </div>
+
+              <!-- Mes 12 -->
+              <div class="bar-group">
+                <div class="bar-wrapper">
+                  <div class="bar cost-bar" style="height: 50%;"></div>
+                  <div class="bar rev-bar" style="height: 100%;"></div>
+                </div>
+                <span class="bar-label">Mes 12<br><small>Maduración</small></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="insight-callout" style="margin-top: 32px;">
+            <div class="insight-icon">■</div>
+            <div>
+              <strong>Acreditación de Eficiencia:</strong> 
+              Utilizar infraestructura Serverless (Supabase + Vercel) hace que el costo sea elástico. El incremento en gastos solamente ocurre cuando aumenta el volumen de clientes transaccionando pagos.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: COSTOS -->
+      <section class="section" id="costos">
+        <div class="section-inner">
+          <span class="section-tag">06 — PRESUPUESTO TÉCNICO</span>
+          <h2>Inversión en Infraestructura y Recursos</h2>
+          <p class="section-desc">
+            Los costos de servidores son marginales; el factor crítico es el tiempo de ingeniería aplicado a lo que genera negocio.
+          </p>
+
+          <div class="costs-grid">
+            <div class="cost-card glass-card">
+              <h3 class="cost-phase">
+                Fase MVP <span class="cost-badge">Meses 1-2</span>
+              </h3>
+              <div class="cost-items">
+                <div class="cost-row">
+                  <span class="cost-name">Supabase Pro</span>
+                  <span class="cost-purpose">Base de Datos, Auth, Edge Functions</span>
+                  <span class="cost-price">$30</span>
+                </div>
+                <div class="cost-row">
+                  <span class="cost-name">Vercel Pro</span>
+                  <span class="cost-purpose">Hosting Dashboard y Certificados SSL</span>
+                  <span class="cost-price">$25</span>
+                </div>
+                <div class="cost-row">
+                  <span class="cost-name">OpenAI API</span>
+                  <span class="cost-purpose">Motor de Inteligencia Artificial</span>
+                  <span class="cost-price">$15–60</span>
+                </div>
+                <div class="cost-row">
+                  <span class="cost-name">WhatsApp Cloud API</span>
+                  <span class="cost-purpose">Canal de mensajería oficial</span>
+                  <span class="cost-price">~$0.05/conv</span>
+                </div>
+                <div class="cost-row">
+                  <span class="cost-name">Stripe</span>
+                  <span class="cost-purpose">Procesamiento de pagos reales</span>
+                  <span class="cost-price">2.9% + 30¢</span>
+                </div>
+              </div>
+              <div class="cost-total">
+                <span>ESTIMADO MENSUAL MVP</span>
+                <span class="cost-total-amount">~$70–120 <small
+                  >USD/mes</small></span>
+              </div>
+            </div>
+
+            <div class="cost-card glass-card">
+              <h3 class="cost-phase">
+                Fase de Escalamiento <span class="cost-badge secondary">Meses 3-4</span>
+              </h3>
+              <div class="cost-items">
+                <div class="cost-row">
+                  <span class="cost-name">Servidor n8n</span>
+                  <span class="cost-purpose">Orquestación de workflows complejos</span>
+                  <span class="cost-price">+$25–60</span>
+                </div>
+                <div class="cost-row">
+                  <span class="cost-name">OpenAI (Escalado)</span>
+                  <span class="cost-purpose">Mayor consumo por aumento de clientes</span>
+                  <span class="cost-price">+$60–240</span>
+                </div>
+              </div>
+              <div class="cost-total">
+                <span>TOTAL ESTIMADO FASE 2</span>
+                <span class="cost-total-amount">~$155–420 <small
+                  >USD/mes</small></span>
+              </div>
+              <p class="cost-note">ACCIONABLE SOLO AL VALIDAR DEMANDA COMERCIAL</p>
+            </div>
+          </div>
+
+          <div class="insight-callout glass-card">
+            <div class="insight-icon">■</div>
+            <div>
+              <strong>Reporte a Dirección Técnica:</strong> El costo técnico inicial es marginal ($55-95 USD). La inversión real es el <strong>tiempo de ingeniería</strong>. La pregunta clave para los socios es: <strong>"¿estamos usando las horas de desarrollo en las funcionalidades que generan ingresos más rápido?"</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: CICLO DE TRABAJO -->
+      <section class="section section-dark" id="ciclo">
+        <div class="section-inner">
+          <span class="section-tag">07 — METODOLOGÍA DE TRABAJO</span>
+          <h2>Ciclo de Desarrollo Ágil</h2>
+          <p class="section-desc">
+            Implementación cíclica con entregas funcionales. La dirección valida el producto mediante demos reales, no presentaciones teóricas.
+          </p>
+
+          <div class="mermaid-container glass-card">
+            <pre
+              class="mermaid"
+            >
+flowchart TD
+    A["Planificación<br/>(2 horas)"]
+    B["Desarrollo Core<br/>(8-9 días)"]
+    C["Pruebas de QA<br/>(1-2 días)"]
+    D{"¿Producto<br/>Funcional?"}
+    E["Deploy e Impacto<br/>Producción"]
+    F["Revisión con<br/>Stakeholders"]
+
+    A --> B --> C --> D
+    D -- Ajustar --> B
+    D -- Validado --> E --> F --> A
+
+    style A fill:#050505,stroke:#0ea5e9,color:#fff,stroke-width:2px
+    style E fill:#050505,stroke:#10b981,color:#fff,stroke-width:2px
+          </pre>
+          </div>
+
+          <div class="deliverables-grid">
+            <div class="deliverable glass-card">
+              <div class="deliverable-icon number-icon">01</div>
+              <h4>Demo en Vivo</h4>
+              <p>La aplicación real funcionando en cada sprint. Sin maquetas ni slides.</p>
+            </div>
+            <div class="deliverable glass-card">
+              <div class="deliverable-icon number-icon">02</div>
+              <h4>Métricas Operativas</h4>
+              <p>Reporte de estabilidad, velocidad y objetivos cumplidos.</p>
+            </div>
+            <div class="deliverable glass-card">
+              <div class="deliverable-icon number-icon">03</div>
+              <h4>Gestión de Bloqueos</h4>
+              <p>Identificación temprana de obstáculos técnicos o de negocio.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: TIMELINE -->
+      <section class="section" id="timeline">
+        <div class="section-inner">
+          <span class="section-tag">08 — PLAN DE DESPLIEGUE</span>
+          <h2>Cronograma de Ejecución</h2>
+          <p class="section-desc">
+            Objetivo: 10 semanas para el primer cliente productivo. Entregables concretos al final de cada ciclo.
+          </p>
+
+          <div class="timeline">
+            <div class="timeline-item" data-week="1-2">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-badge">Sprint 1</div>
+                <h4>Infraestructura Base</h4>
+                <p>Estructura de Base de Datos, Sistemas de Autenticación y Esquema Multitenant en Supabase.</p>
+                <div class="timeline-demo">
+                  ENTREGA: Arquitectura de datos funcional y segura.
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" data-week="3-4">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-badge">Sprint 2</div>
+                <h4>Motor de Ventas (WA + IA)</h4>
+                <p>Integración oficial de WhatsApp Business API con modelos de lenguaje inteligente para responder leads.</p>
+                <div class="timeline-demo">
+                  ENTREGA: Chat Bot respondiendo en dispositivos reales.
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" data-week="5-6">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-badge">Sprint 3</div>
+                <h4>Módulo de Monetización</h4>
+                <p>Implementación de Stripe para enviar links de pago y gestionar cobros de forma automatizada vía WhatsApp.</p>
+                <div class="timeline-demo">
+                  ENTREGA: Flujo completo de venta con link de pago real.
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item" data-week="7-8">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-badge">Sprint 4</div>
+                <h4>Panel de Gestión Admnin</h4>
+                <p>Dashboard para el tenant donde puede visualizar leads, chats ativos y estado de facturación.</p>
+                <div class="timeline-demo">
+                  ENTREGA: Plataforma visual con datos en tiempo real.
+                </div>
+              </div>
+            </div>
+            <div class="timeline-item final" data-week="9-10">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-badge final">Sprint 5</div>
+                <h4>Lanzamiento en Producción</h4>
+                <p>Ajustes finales, QA exhaustivo y onboarding del primer cliente real para validar el modelo de negocio.</p>
+                <div class="timeline-demo">
+                  META LOGRADA: Producto facturando con cliente real.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: RIESGOS -->
+      <section class="section section-dark" id="riesgos">
+        <div class="section-inner">
+          <span class="section-tag">09 — GESTIÓN DE RIESGOS</span>
+          <h2>Matriz de Probabilidades y Mitigación</h2>
+          <p class="section-desc">
+            Identificación de riesgos externos e internos con sus respectivos planes de acción preventivos.
+          </p>
+
+          <div class="risk-grid">
+            <div class="risk-card glass-card risk-high">
+              <div class="risk-level"> RIESGO ALTO</div>
+              <h4>Scope Creep</h4>
+              <p>Adición de funcionalidades fuera de tiempo que retrasan el lanzamiento comercial.</p>
+              <div class="risk-mitigation">
+                Congelación de requisitos por sprint. Cambios se mueven al backlog del siguiente periodo.
+              </div>
+            </div>
+            <div class="risk-card glass-card risk-medium">
+              <div class="risk-level"> RIESGO MEDIO</div>
+              <h4>Bloqueos de WhatsApp API</h4>
+              <p>Restricciones de Meta por mal uso de plantillas o políticas de mensajería.</p>
+              <div class="risk-mitigation">
+                Uso riguroso de la API oficial y respeto total a las políticas de templates de Meta.
+              </div>
+            </div>
+            <div class="risk-card glass-card risk-medium">
+              <div class="risk-level"> RIESGO MEDIO</div>
+              <h4>Respuestas Incorrectas de IA</h4>
+              <p>Errores en la lógica conversacional que afecten la experiencia del usuario final.</p>
+              <div class="risk-mitigation">
+                System prompts robustos, límites de contexto y sistema de fallback a humano ante dudas.
+              </div>
+            </div>
+            <div class="risk-card glass-card risk-medium">
+              <div class="risk-level"> RIESGO MEDIO</div>
+              <h4>Exceso de Costos en OpenAI</h4>
+              <p>Consumo excesivo de tokens por procesos ineficientes en conversaciones largas.</p>
+              <div class="risk-mitigation">
+                Optimización vía GPT-4o-mini, sistemas de caching locales y alertas de presupuesto.
+              </div>
+            </div>
+            <div class="risk-card glass-card risk-high">
+              <div class="risk-level"> RIESGO ALTO</div>
+              <h4>Priorización Errónea</h4>
+              <p>Exigir funcionalidades visuales complejas antes de tener el flujo de ventas validado.</p>
+              <div class="risk-mitigation">
+                Foco total en RESULTADOS. Los clientes iniciales recompensan la utilidad sobre la estética.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: LO QUE NECESITO -->
+      <section class="section" id="requisitos">
+        <div class="section-inner">
+          <span class="section-tag">10 — REQUERIMIENTOS PARA LA DIRECCIÓN</span>
+          <h2>Acciones y Necesidades Críticas</h2>
+          <p class="section-desc">
+            Para cumplir con el cronograma, se requieren 5 elementos clave de los stakeholders.
+          </p>
+
+          <div class="requirements-grid">
+            <div class="req-card glass-card">
+              <div class="req-number">01</div>
+              <h4>Definir Perfil de Cliente Ideal</h4>
+              <p>
+                ¿Odontólogos? ¿Bienes Raíces? Necesitamos saber <strong
+                >A QUIÉN le vendemos</strong> para configurar la IA de forma precisa desde el día 1.
+              </p>
+            </div>
+            <div class="req-card glass-card">
+              <div class="req-number">02</div>
+              <h4>Cuentas de WhatsApp Business</h4>
+              <p>
+                Perfil verificado de negocio. Este proceso requiere de <strong>1 a 3 días</strong> para aprobación por parte de Meta.
+              </p>
+            </div>
+            <div class="req-card glass-card">
+              <div class="req-number">03</div>
+              <h4>Acceso a Stripe</h4>
+              <p>
+                Cuenta configurada para recibir <strong>pagos reales</strong>. Sin facturación no hay validación de negocio posible.
+              </p>
+            </div>
+            <div class="req-card glass-card">
+              <div class="req-number">04</div>
+              <h4>Blindaje del Alcance (Scope)</h4>
+              <p>
+                Las nuevas funcionalidades se discuten en la <strong>revisión de cada sprint (14 días)</strong>, no durante el desarrollo activo.
+              </p>
+            </div>
+            <div class="req-card glass-card">
+              <div class="req-number">05</div>
+              <h4>Primer Cliente Piloto</h4>
+              <p>
+                Asegurar un usuario real dispuesto a probar y pagar por la versión MVP para obtener feedback de mercado inmediato.
+              </p>
+            </div>
+          </div>
+
+          <div class="commitment-box glass-card">
+            <p>
+              "La estrategia está definida. Contamos con las bases técnicas para lograr un despliegue exitoso en 10 semanas si mantenemos el foco en las funcionalidades que generan valor comercial directo. 
+              <strong>El objetivo de Kraken AI es automatizar ventas recurrentes; la excelencia visual evolucionará tras la validación de mercado.</strong>"
+            </p>
+            <div class="signature">
+              <p>Ingeniero Lead / Estratega de Software</p>
+              <p class="signature-role">[INFORME TÉCNICO PARA JASEMA SERVICIOS DIGITALES]</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
